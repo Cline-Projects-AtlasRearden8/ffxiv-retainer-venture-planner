@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FFXIV Retainer Venture Planner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>FFXIV Retainer Venture Planner</h1>
+    <p>Track venture timers, item goals, and gil targets offline</p>
+  </header>
+
+  <main>
+    <section id="ventures" class="panel">
+      <h2>Venture Timers</h2>
+      <div id="ventures-list"></div>
+      <form id="venture-form">
+        <input type="text" id="venture-name" placeholder="Venture name" required>
+        <input type="number" id="venture-duration" placeholder="Duration (min)" min="1" required>
+        <button type="submit">Add Venture</button>
+      </form>
+    </section>
+
+    <section id="item-goals" class="panel">
+      <h2>Item Goals</h2>
+      <div id="item-goals-list"></div>
+      <form id="item-goal-form">
+        <input type="text" id="item-name" placeholder="Item name" required>
+        <input type="number" id="item-quantity" placeholder="Quantity" min="1" required>
+        <button type="submit">Add Goal</button>
+      </form>
+    </section>
+
+    <section id="gil-targets" class="panel">
+      <h2>Gil Targets</h2>
+      <div id="gil-targets-list"></div>
+      <form id="gil-target-form">
+        <input type="number" id="gil-amount" placeholder="Gil amount" min="1" required>
+        <button type="submit">Add Target</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Copyright (c) 2026 Asdale Dynamics, LLC</p>
+    <p>Local-first, offline FFXIV retainer venture tracking</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

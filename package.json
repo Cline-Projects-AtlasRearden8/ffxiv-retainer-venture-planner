@@ -1,0 +1,16 @@
+{
+  "name": "ffxiv-retainer-venture-planner",
+  "version": "1.0.0",
+  "description": "Offline static HTML/JS web app for tracking FFXIV retainer venture timers, item goals, and gil targets",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^30.5.2",
+    "jsdom": "^29.1.1"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  }
+}
